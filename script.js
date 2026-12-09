@@ -18,8 +18,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Track ViewContent with the Meta Pixel
   trackMeta('ViewContent', {
-    content_name: 'Workshop WebGIS',
-    content_category: 'workshop'
+    content_name: document.body.classList.contains('matricula-page') ? 'Programa Ambiental Pro' : 'Workshop QGIS',
+    content_category: document.body.classList.contains('matricula-page') ? 'formacao' : 'workshop'
   });
 });
 
