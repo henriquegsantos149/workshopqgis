@@ -708,3 +708,27 @@
   .pap-bonus-clock { gap: 8px; }
   .pap-bonus-clock-label { max-width: 64px; line-height: 1.3; font-size: .6rem; }
 }
+
+@media (min-width: 768px) {
+  .pap-bonus-banner {
+    padding-top: 10px;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+  .pap-bonus-banner-inner { gap: 20px; }
+  .pap-bonus-copy .pap-bonus-items { font-size: .9rem; }
+  .pap-bonus-copy .pap-bonus-label {
+    padding: 2px 9px;
+    font-size: .7rem;
+    margin-right: 7px;
+  }
+  .pap-bonus-countdown { gap: 6px; }
+  .pap-bonus-countdown > span {
+    min-width: 42px;
+    padding: 5px 7px;
+    border-radius: 7px;
+  }
+  .pap-bonus-countdown strong { font-size: 1.3rem; }
+  .pap-bonus-countdown small { font-size: .55rem; }
+  .pap-bonus-clock { gap: 10px; }
+  .pap-bonus-clock-label { font-size: .7rem; }
+}
