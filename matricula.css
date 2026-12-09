@@ -732,3 +732,76 @@
   .pap-bonus-clock { gap: 10px; }
   .pap-bonus-clock-label { font-size: .7rem; }
 }
+
+/* Contain decorative layers and prevent intrinsic widths from widening the page. */
+html:has(body.matricula-page) {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+body.matricula-page {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+.matricula-page main,
+.matricula-page main > section {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.matricula-page .grid-2 > *,
+.matricula-page .hero-container > *,
+.matricula-page .pricing-layout > *,
+.matricula-page .comparison-grid > *,
+.matricula-page .testimonials-carousel-wrapper,
+.matricula-page .testimonials-carousel,
+.matricula-page .pap-bonus-copy {
+  min-width: 0;
+}
+
+.matricula-page img { max-width: 100%; }
+
+@media (max-width: 991px) {
+  .matricula-page .nav-menu {
+    right: 0;
+    transform: translateX(100%);
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform var(--transition-normal), visibility var(--transition-normal);
+  }
+  .matricula-page .nav-menu.open {
+    transform: translateX(0);
+    visibility: visible;
+    pointer-events: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .matricula-page .glow-bg-radial {
+    left: auto;
+    right: 0;
+    width: min(280px, 75vw);
+  }
+  .matricula-page .pap-bonus-clock {
+    max-width: 100%;
+    min-width: 0;
+  }
+  .matricula-page .pap-bonus-items,
+  .matricula-page .module-title,
+  .matricula-page .faq-toggle > span:first-child {
+    overflow-wrap: anywhere;
+  }
+  .matricula-page .pap-bonus-clock-label { flex-shrink: 1; }
+  .matricula-page .pap-price-prefix { flex-shrink: 0; }
+}
+
+@media (max-width: 360px) {
+  .matricula-page .pap-enrollment-card { padding-left: 18px; padding-right: 18px; }
+  .matricula-page .pap-price-number { font-size: 2.75rem; }
+  .matricula-page .pap-price-prefix,
+  .matricula-page .pap-price-prefix > span { font-size: .9rem; }
+}
