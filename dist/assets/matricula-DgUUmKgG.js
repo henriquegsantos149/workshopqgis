@@ -1,1 +1,0 @@
-import"./script-D__7VO7U.js";document.querySelectorAll("[data-pap-checkout]").forEach(t=>{const r=t.href,e=()=>{const o=new URL(r),a=window.getQgisAttribution();for(const[n,c]of Object.entries(a))c&&o.searchParams.set(n,c);t.href=o.toString()};e(),t.addEventListener("click",e)});

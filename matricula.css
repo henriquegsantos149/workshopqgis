@@ -268,3 +268,333 @@
   }
   .matricula-page .pap-certificate-seal img { max-width: 260px; }
 }
+
+.pap-bonus-banner[hidden] {
+  display: none;
+}
+
+.pap-bonus-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1200;
+  padding: 16px 0 calc(16px + env(safe-area-inset-bottom));
+  background: rgba(9, 28, 19, .97);
+  border-top: 2px solid #8cce38;
+  box-shadow: 0 -10px 36px rgba(0, 0, 0, .28);
+  backdrop-filter: blur(16px);
+}
+
+.pap-bonus-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.pap-bonus-label {
+  color: #b5e57d;
+}
+
+.pap-bonus-items {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  color: #f6faef;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.pap-bonus-items > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pap-bonus-items svg {
+  width: 20px;
+  height: 20px;
+  color: #b5e57d;
+  flex-shrink: 0;
+}
+
+.pap-bonus-clock {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.pap-bonus-clock-label {
+  color: #c3d0c4;
+  font-size: .75rem;
+}
+
+.pap-bonus-countdown {
+  display: flex;
+  gap: 8px;
+}
+
+.pap-bonus-countdown > span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 48px;
+  padding: 6px 8px;
+  border: 1px solid rgba(181, 229, 125, .2);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, .25);
+}
+
+.pap-bonus-countdown strong {
+  font-family: var(--font-title);
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  color: #ffd54a;
+}
+
+.pap-bonus-countdown small {
+  color: #c3d0c4;
+  font-size: .6rem;
+}
+
+.matricula-page.pap-bonus-active {
+  padding-bottom: calc(116px + env(safe-area-inset-bottom));
+}
+
+@media (max-width: 767px) {
+  .pap-bonus-banner {
+    padding: 12px 0 calc(12px + env(safe-area-inset-bottom));
+  }
+  .pap-bonus-banner-inner {
+    flex-direction: column-reverse;
+    gap: 10px;
+    text-align: center;
+  }
+  .pap-bonus-items {
+    justify-content: center;
+    font-size: .8rem;
+    gap: 4px 14px;
+  }
+  .pap-bonus-items svg { width: 16px; height: 16px; }
+  .pap-bonus-countdown > span { min-width: 42px; padding: 4px 7px; }
+  .pap-bonus-countdown strong { font-size: 1.2rem; }
+  .matricula-page.pap-bonus-active {
+    padding-bottom: calc(180px + env(safe-area-inset-bottom));
+  }
+}
+
+/* Matrícula: compact layout for tablets and phones. */
+@media (max-width: 991px) {
+  .matricula-page .grid-2,
+  .matricula-page .comparison-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .matricula-page .hero-visual,
+  .matricula-page .pricing-wrapper {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    min-width: 0;
+  }
+
+  .matricula-page .section-padding,
+  .matricula-page .pricing-section {
+    min-height: auto;
+    padding: 48px 0;
+  }
+
+  .matricula-page .pap-certificate-seal {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .matricula-page {
+    scroll-padding-bottom: calc(var(--pap-bonus-height, 112px) + 16px);
+  }
+
+  .matricula-page .container {
+    padding-left: 20px;
+    padding-right: 20px;
+    min-width: 0;
+  }
+
+  .matricula-page .site-header { padding: 10px 0; }
+  .matricula-page .site-logo { height: 36px; max-width: 150px; object-fit: contain; }
+  .matricula-page .mobile-menu-toggle { min-width: 44px; min-height: 44px; }
+  .matricula-page .nav-menu { width: min(300px, 88vw); overflow-y: auto; }
+  .matricula-page .nav-menu ul { gap: 18px; }
+
+  .matricula-page .hero-section {
+    min-height: auto;
+    padding-top: 96px;
+    padding-bottom: 40px;
+  }
+  .matricula-page .hero-container { gap: 0; }
+  .matricula-page .hero-content {
+    display: contents;
+  }
+  .matricula-page .hero-content.reveal {
+    opacity: 1;
+    transform: none;
+  }
+  .matricula-page .hero-schedule { grid-row: 1; }
+  .matricula-page .hero-title { grid-row: 2; }
+  .matricula-page .hero-visual {
+    grid-row: 3;
+    margin-top: 8px;
+    margin-bottom: 24px;
+  }
+  .matricula-page .hero-subtitle { grid-row: 4; }
+  .matricula-page .hero-social-proof { grid-row: 5; }
+  .matricula-page .hero-schedule {
+    gap: 6px 16px;
+    margin-bottom: 16px;
+    font-size: .8rem;
+  }
+  .matricula-page .hero-title {
+    font-size: clamp(1.75rem, 7.2vw, 2.35rem);
+    line-height: 1.12;
+    margin-bottom: 16px;
+  }
+  .matricula-page .hero-subtitle {
+    font-size: .9375rem;
+    line-height: 1.6;
+    margin-bottom: 18px;
+  }
+  .matricula-page .hero-social-proof {
+    padding-top: 12px;
+    gap: 10px;
+  }
+  .matricula-page .social-proof-text { font-size: .75rem; line-height: 1.5; }
+  .matricula-page .avatar-placeholder { width: 36px; height: 36px; font-size: .65rem; }
+  .matricula-page .avatars-group { flex-shrink: 0; }
+
+  .matricula-page .pap-enrollment-card { padding: 28px 22px; }
+  .matricula-page .pap-enrollment-card .card-title { font-size: 1.5rem; }
+  .matricula-page .pap-enrollment-card .card-subtitle { font-size: .85rem; }
+  .matricula-page .pap-price { margin: 20px 0 24px; }
+  .matricula-page .pap-price-number { font-size: clamp(3rem, 13vw, 3.8rem); }
+  .matricula-page .pap-price-prefix,
+  .matricula-page .pap-price-prefix > span { font-size: 1.05rem; }
+  .matricula-page .pap-security { margin-top: 18px; font-size: .7rem; }
+
+  .matricula-page .section-header { margin-bottom: 28px; }
+  .matricula-page .section-title,
+  .matricula-page #certificado .section-title,
+  .matricula-page .instructor-title {
+    font-size: clamp(1.65rem, 6.5vw, 2rem);
+    line-height: 1.18;
+    margin-bottom: 14px;
+  }
+  .matricula-page .section-desc,
+  .matricula-page .section-desc-left,
+  .matricula-page .vibecoding-body-text,
+  .matricula-page .instructor-desc p { font-size: .9375rem; line-height: 1.6; }
+  .matricula-page .comparison-card { padding: 24px 20px; }
+  .matricula-page .comparison-card h3 { font-size: 1.2rem; }
+  .matricula-page .comparison-list li { font-size: .875rem; gap: 10px; }
+  .matricula-page .curriculum-accordion-list { gap: 10px; }
+  .matricula-page .accordion-toggle {
+    flex-direction: row;
+    align-items: center;
+    min-height: 64px;
+    padding: 14px;
+    gap: 10px;
+  }
+  .matricula-page .module-number {
+    font-size: .65rem;
+    min-width: 26px;
+    margin-right: 0;
+    padding: 4px 6px;
+    text-align: center;
+  }
+  .matricula-page .module-title {
+    font-size: .875rem;
+    line-height: 1.35;
+    padding-right: 0;
+    min-width: 0;
+  }
+  .matricula-page .accordion-icon { align-self: center; }
+  .matricula-page .accordion-icon svg { width: 18px; height: 18px; }
+  .matricula-page .accordion-body { padding: 0 16px 20px; font-size: .875rem; }
+  .matricula-page .accordion-body p { font-size: .875rem; line-height: 1.65; }
+  .matricula-page .benefit-card-detailed { padding: 16px; gap: 12px; }
+  .matricula-page .benefit-info h3 { font-size: 1rem; }
+  .matricula-page .benefit-info p { font-size: .8rem; }
+  .matricula-page .faq-toggle { padding: 18px 16px; font-size: .95rem; gap: 12px; }
+  .matricula-page .faq-body { padding: 0 16px 20px; font-size: .875rem; }
+  .matricula-page .faq-body p { font-size: .875rem; line-height: 1.65; }
+  .matricula-page .pricing-layout { gap: 24px; }
+  .matricula-page .feature-item { font-size: .875rem; }
+  .matricula-page #vibecoding .vibecoding-visual { padding: 28px; }
+  .matricula-page .pap-certificate-seal img { max-width: 280px; margin: 12px auto; }
+  .matricula-page .pap-seal-caption { padding-top: 16px; }
+  .matricula-page .student-maps-grid { gap: 16px; margin-top: 24px; }
+  .matricula-page .footer-logo { max-width: 180px; }
+
+  .pap-bonus-banner { padding: 10px 0 calc(10px + env(safe-area-inset-bottom)); }
+  .pap-bonus-banner-inner { gap: 8px; }
+  .pap-bonus-clock { gap: 10px; }
+  .pap-bonus-clock-label { font-size: .65rem; }
+  .pap-bonus-countdown { gap: 9px; }
+  .pap-bonus-countdown > span {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 3px;
+    min-width: 0;
+    border: 0;
+    padding: 0;
+    background: transparent;
+  }
+  .pap-bonus-countdown strong { font-size: 1.15rem; }
+  .pap-bonus-countdown small { font-size: .55rem; }
+  .pap-bonus-items { font-size: .7rem; gap: 3px 9px; }
+  .pap-bonus-items > span { gap: 4px; }
+  .pap-bonus-items svg { width: 14px; height: 14px; }
+}
+
+.matricula-page.pap-bonus-active {
+  padding-bottom: calc(var(--pap-bonus-height, 116px) + 16px);
+}
+
+.pap-floating-cta[hidden] {
+  display: none;
+}
+
+.pap-floating-cta {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  z-index: 1250;
+  min-height: 50px;
+  padding: 14px 22px;
+  border-radius: 999px;
+  font-size: .9375rem;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .3);
+}
+
+.pap-bonus-active .pap-floating-cta {
+  bottom: calc(var(--pap-bonus-height, 116px) + 12px);
+}
+
+.pap-floating-cta svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 767px) {
+  .pap-floating-cta {
+    right: max(16px, env(safe-area-inset-right));
+    font-size: .85rem;
+    padding: 12px 18px;
+    max-width: calc(100% - 32px);
+  }
+}
