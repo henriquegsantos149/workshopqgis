@@ -297,14 +297,18 @@
   color: #b5e57d;
 }
 
+
+
+
 .pap-bonus-items {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 8px 24px;
-  color: #f6faef;
-  font-size: 1rem;
-  font-weight: 600;
+  color: #edf7e6;
+  font-size: .9rem;
+  font-weight: 500;
+  line-height: 1.5;
 }
 
 .pap-bonus-items > span {
@@ -370,7 +374,7 @@
     padding: 12px 0 calc(12px + env(safe-area-inset-bottom));
   }
   .pap-bonus-banner-inner {
-    flex-direction: column-reverse;
+    flex-direction: column;
     gap: 10px;
     text-align: center;
   }
@@ -597,4 +601,110 @@
     padding: 12px 18px;
     max-width: calc(100% - 32px);
   }
+}
+
+/* Consistent typography for the two promotional lines. */
+.pap-bonus-copy strong {
+  font-weight: 700;
+}
+
+.pap-bonus-items svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 767px) {
+  .pap-bonus-items {
+    font-size: .75rem;
+    line-height: 1.5;
+  }
+  .pap-bonus-items svg { width: 15px; height: 15px; }
+}
+
+/* One continuous bonus sentence, wrapping naturally on small screens. */
+.pap-bonus-copy .pap-bonus-items {
+  display: block;
+}
+.pap-bonus-items [data-access-banner-message] {
+  display: inline;
+}
+.pap-bonus-items [data-access-banner-message][hidden] {
+  display: none;
+}
+
+/* Promotional banner emphasis. */
+.pap-bonus-banner {
+  background: radial-gradient(ellipse at 15% 100%, rgba(92, 156, 40, .24), transparent 60%), #091c13;
+  border-top: 2px solid #a4db49;
+  box-shadow: 0 -12px 36px rgba(0, 0, 0, .35), 0 -2px 16px rgba(164, 219, 73, .12);
+  padding-top: 18px;
+  padding-bottom: calc(18px + env(safe-area-inset-bottom));
+}
+
+.pap-bonus-copy .pap-bonus-items {
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.65;
+  color: #f5f9ed;
+}
+
+.pap-bonus-copy .pap-bonus-label {
+  display: inline-block;
+  vertical-align: baseline;
+  padding: 3px 11px;
+  margin-right: 10px;
+  background: #b2df61;
+  color: #122309;
+  border-radius: 6px;
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .03em;
+}
+
+.pap-bonus-countdown > span {
+  min-width: 52px;
+  padding: 8px 10px;
+  background: #07120c;
+  border: 1px solid rgba(255, 213, 74, .28);
+  border-radius: 9px;
+}
+
+.pap-bonus-countdown strong {
+  font-size: 1.6rem;
+  text-shadow: 0 0 16px rgba(255, 213, 74, .16);
+}
+
+.pap-bonus-clock-label {
+  color: #d0dacb;
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  .pap-bonus-banner {
+    padding-top: 10px;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+  .pap-bonus-banner-inner { gap: 9px; }
+  .pap-bonus-copy .pap-bonus-items {
+    font-size: .78rem;
+    line-height: 1.6;
+  }
+  .pap-bonus-copy .pap-bonus-label {
+    font-size: .65rem;
+    padding: 1px 7px;
+    margin-right: 5px;
+  }
+  .pap-bonus-countdown { gap: 5px; }
+  .pap-bonus-countdown > span {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 3px;
+    min-width: 0;
+    padding: 4px 6px;
+    border-radius: 6px;
+  }
+  .pap-bonus-countdown strong { font-size: 1.1rem; }
+  .pap-bonus-clock { gap: 8px; }
+  .pap-bonus-clock-label { max-width: 64px; line-height: 1.3; font-size: .6rem; }
 }
