@@ -2654,3 +2654,47 @@ a {
 .student-map-card:hover .zoom-btn {
   transform: translateY(0) scale(1);
 }
+
+/* Corta no celular o que sai pela lateral (brilhos de fundo, menu fechado, carrossel),
+   para a página não abrir mais larga que a tela. "clip" não cria rolagem própria. */
+html,
+body {
+  overflow-x: clip;
+}
+
+/* Página perpétua: preço em parcelas, CTA do conteúdo e textos de apoio */
+.vibecoding-body-text + .vibecoding-body-text {
+  margin-top: 16px;
+}
+
+.vibecoding-support-text {
+  margin-top: 24px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.curriculum-cta {
+  margin-top: 40px;
+}
+
+.price-installments {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text-light);
+  line-height: 1.4;
+}
+
+.price-or {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin: 6px 0 8px;
+}
+
+.registration-form [role="status"] {
+  margin-top: 12px;
+  font-size: 0.875rem;
+  text-align: center;
+  line-height: 1.4;
+}

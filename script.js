@@ -212,7 +212,12 @@ function initEnrollmentForm() {
   const forms = document.querySelectorAll('#enrollment-form, #hero-enrollment-form');
   if (forms.length === 0) return;
 
-  const CHECKOUT_URL = 'https://pay.voompcreators.com.br/5iKtjhJGX8tL6cik/offer/bpV9DD';
+  // [PLACEHOLDER_CHECKOUT_VOOMP_QGIS_PERPETUO] O produto perpétuo ainda não foi criado na Voomp.
+  // Troque o valor abaixo pelo link da oferta (https://pay.voompcreators.com.br/...) quando a equipe criar.
+  // Enquanto for o placeholder, o formulário envia os dados, mas não redireciona: mostra "em breve".
+  const CHECKOUT_PLACEHOLDER = '[PLACEHOLDER_CHECKOUT_VOOMP_QGIS_PERPETUO]';
+  const CHECKOUT_URL = '[PLACEHOLDER_CHECKOUT_VOOMP_QGIS_PERPETUO]';
+  const checkoutReady = CHECKOUT_URL !== CHECKOUT_PLACEHOLDER && /^https:\/\//.test(CHECKOUT_URL);
   const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
 
   forms.forEach(form => {
@@ -244,10 +249,12 @@ function initEnrollmentForm() {
         area: education === 'sim' ? String(formData.get('education_area') || '').trim() : '',
         ...Object.fromEntries(utmKeys.map(key => [key, typeof attribution[key] === 'string' ? attribution[key] : '']))
       };
-      const checkout = new URL(CHECKOUT_URL);
-      utmKeys.forEach(key => {
-        if (payload[key]) checkout.searchParams.set(key, payload[key]);
-      });
+      const checkout = checkoutReady ? new URL(CHECKOUT_URL) : null;
+      if (checkout) {
+        utmKeys.forEach(key => {
+          if (payload[key]) checkout.searchParams.set(key, payload[key]);
+        });
+      }
 
       try {
         const response = await fetch('/api/interesse', {
@@ -268,6 +275,16 @@ function initEnrollmentForm() {
           window.dataLayer = window.dataLayer || [];
           window.dataLayer.push({ event: 'lead_qualificado' });
           trackMeta('lead_qualificado', metaCustomData);
+        }
+        if (!checkout) {
+          // Checkout ainda não existe: não redireciona.
+          status.textContent = 'Recebemos seus dados. O pagamento das aulas estará disponível em breve.';
+          form.reset();
+          const educationSelect = form.querySelector('select[name="education"]');
+          if (educationSelect) educationSelect.dispatchEvent(new Event('change'));
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = buttonLabel;
+          return;
         }
         submitBtn.textContent = 'Redirecionando...';
         window.location.href = checkout.toString();
