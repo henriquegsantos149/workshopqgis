@@ -2698,3 +2698,13 @@ body {
   text-align: center;
   line-height: 1.4;
 }
+
+/* Por dentro do treinamento */
+.inside-platform { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; margin-top: 48px; align-items: start; }
+.inside-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 24px; }
+.inside-card { margin: 0; background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(10, 30, 20, 0.12); }
+.inside-card img { display: block; width: 100%; height: auto; }
+.inside-card figcaption { padding: 14px 18px; font-size: 0.95rem; line-height: 1.45; color: #2b3a33; }
+@media (max-width: 900px) {
+  .inside-platform, .inside-grid { grid-template-columns: 1fr; }
+}
