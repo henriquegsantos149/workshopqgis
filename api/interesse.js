@@ -18,6 +18,9 @@ export default async function handler(req, res) {
         nome: nome.trim(), email: email.trim(), telefone: telefone.replace(/\D/g, ''),
         graduacao, area: graduacao === 'sim' ? area.trim() : '',
         data_inscricao: new Date().toISOString(),
+        // [FALTA CONFIRMAR] Esta tag e o cenário do Make são os do workshop ao vivo (dez/2026).
+        // A versão perpétua ainda não tem tag, campos nem cenário próprios no ActiveCampaign/Make.
+        // Não trocar por IDs inventados: confirmar com automacao-email antes de publicar.
         tag: '[WK][QGISNAPRATICA] Leads Trackeamento'
       };
       let pageParams = new URLSearchParams();

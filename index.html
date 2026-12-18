@@ -27,22 +27,48 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Aprenda QGIS na prática, da instalação ao mapa final, com um presente sobre Claude e IA. Workshop ao vivo em 09/12/2026, das 17h às 20h. R$ 39,00.">
-  <meta name="keywords" content="QGIS, Geoprocessamento, Cartografia, SIRGAS 2000, Inteligência Artificial, Claude, Ambiental Pro">
+  <meta name="description" content="Aulas gravadas de QGIS: do projeto vazio ao mapa com APP de altitude e declividade, e o QGIS conectado ao Claude. Assista no seu ritmo. R$ 67,00.">
+  <meta name="keywords" content="QGIS, Geoprocessamento, Cartografia, SIRGAS 2000, APP, Código Florestal, ANADEM, Inteligência Artificial, Claude, MCP, Ambiental Pro">
   <meta name="author" content="Ambiental Pro">
-  
+  <link rel="canonical" href="https://workshopqgis.ambientalpro.com.br/">
+
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://workshopqgis.ambientalpro.com.br/">
-  <meta property="og:title" content="Workshop de QGIS ao vivo em 09/12 | Ambiental Pro">
-  <meta property="og:description" content="Aprenda QGIS na prática, da instalação à entrega de mapas profissionais, com um presente sobre Claude e IA. Ao vivo em 09/12/2026, das 17h às 20h. R$ 39,00.">
+  <meta property="og:title" content="Workshop QGIS na Prática: do zero ao mapa | Ambiental Pro">
+  <meta property="og:description" content="Aulas gravadas de QGIS: do projeto vazio ao mapa com APP de altitude e declividade, e o QGIS conectado ao Claude. Assista no seu ritmo. R$ 67,00.">
+  <!-- [PLACEHOLDER_OG_IMAGE] imagem de compartilhamento (1200x630) ainda não existe: pedir ao design e incluir og:image e twitter:image. -->
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary">
-  <meta property="twitter:title" content="Workshop de QGIS ao vivo em 09/12 | Ambiental Pro">
-  <meta property="twitter:description" content="Aprenda QGIS na prática, da instalação à entrega de mapas profissionais, com um presente sobre Claude e IA. Ao vivo em 09/12/2026, das 17h às 20h. R$ 39,00.">
+  <meta property="twitter:title" content="Workshop QGIS na Prática: do zero ao mapa | Ambiental Pro">
+  <meta property="twitter:description" content="Aulas gravadas de QGIS: do projeto vazio ao mapa com APP de altitude e declividade, e o QGIS conectado ao Claude. Assista no seu ritmo. R$ 67,00.">
 
-  <title>Workshop de QGIS ao vivo | 09/12/2026 | Ambiental Pro</title>
+  <title>Workshop QGIS na Prática: do zero ao mapa | Ambiental Pro</title>
+
+  <!-- Dados estruturados do curso (só fatos da copy aprovada) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "Workshop QGIS na Prática",
+    "description": "Aulas gravadas de QGIS: do projeto vazio ao mapa com APP de altitude e declividade, e o QGIS conectado ao Claude. Assista no seu ritmo.",
+    "inLanguage": "pt-BR",
+    "url": "https://workshopqgis.ambientalpro.com.br/",
+    "provider": {
+      "@type": "Organization",
+      "name": "Ambiental Pro",
+      "sameAs": "https://ambientalpro.com.br"
+    },
+    "offers": {
+      "@type": "Offer",
+      "category": "Paid",
+      "price": "67.00",
+      "priceCurrency": "BRL"
+    }
+  }
+  </script>
 
   <!-- Favicon -->
   <link rel="icon" type="image/webp" href="/favicon.webp">
@@ -54,7 +80,7 @@
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="/styles.css">
-  
+
   <!-- Lucide Icons CDN -->
   <script src="https://unpkg.com/lucide@latest"></script>
 </head>
@@ -85,14 +111,14 @@
           <li><a href="#metodo" class="nav-link">O Método</a></li>
           <li><a href="#cronograma" class="nav-link">Conteúdo</a></li>
           <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
-          <li><a href="#vibecoding" class="nav-link">Presente com IA</a></li>
+          <li><a href="#qgis-com-ia" class="nav-link">QGIS com IA</a></li>
           <li><a href="#certificado" class="nav-link">Certificado</a></li>
           <li><a href="#mentor" class="nav-link">O Instrutor</a></li>
           <li><a href="#faq" class="nav-link">Dúvidas</a></li>
         </ul>
       </nav>
       <div class="header-cta">
-        <button class="btn btn-secondary-outline btn-sm open-modal-btn" id="header-cta-btn">Garantir Vaga</button>
+        <button class="btn btn-secondary-outline btn-sm open-modal-btn" id="header-cta-btn">Quero acessar</button>
       </div>
       <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Abrir Menu">
         <i data-lucide="menu"></i>
@@ -101,26 +127,26 @@
   </header>
 
   <main>
-    
+
     <!-- Hero Section -->
     <section id="hero" class="hero-section">
       <div class="container hero-container">
         <div class="hero-content reveal">
           <div class="hero-schedule">
             <span>
-              <i data-lucide="calendar" aria-hidden="true"></i>
-              <time datetime="2026-12-09">9 de dezembro</time>
+              <i data-lucide="play-circle" aria-hidden="true"></i>
+              <span>10 aulas gravadas</span>
             </span>
             <span>
               <i data-lucide="clock" aria-hidden="true"></i>
-              <span>17h às 20h (Brasília)</span>
+              <span>Assista no seu ritmo</span>
             </span>
           </div>
           <h1 class="hero-title">
-            <span class="gradient-text">QGIS do zero ao mapa profissional.</span> Na prática, com IA.
+            <span class="gradient-text">Aprenda QGIS fazendo um mapa de verdade.</span> Depois, peça o mesmo mapa ao Claude.
           </h1>
           <p class="hero-subtitle">
-            Em um encontro ao vivo, acompanhe o caminho da instalação do QGIS à entrega de um mapa: organize dados, faça análises e monte o layout. E descubra como usar o Claude para automatizar etapas e conferir os resultados.
+            Em 10 aulas gravadas, você sai de um projeto vazio e chega a um mapa com APP de altitude e de declividade, pronto para entrar num relatório ambiental. Na última aula, conecta o QGIS ao Claude, pede análises e mapas em linguagem natural e confere o que a IA entregou.
           </p>
           <div class="hero-social-proof">
             <div class="avatars-group">
@@ -129,25 +155,25 @@
             <p class="social-proof-text">Aprenda com a Ambiental Pro, que já treinou mais de <strong>80.000 profissionais.</strong></p>
           </div>
         </div>
-        
+
         <div class="hero-visual reveal delay-1">
           <div class="registration-card glassmorphism">
             <div class="card-glow-top"></div>
             <div class="text-center" style="margin-bottom: 20px;">
-              <h3 class="card-title" style="font-size: 1.5rem; margin-bottom: 8px;">Garanta sua Vaga</h3>
+              <h3 class="card-title" style="font-size: 1.5rem; margin-bottom: 8px;">Garanta seu acesso</h3>
               <p class="card-subtitle" style="font-size: 0.85rem; margin-bottom: 0;">Preencha seus dados e siga para o pagamento.</p>
             </div>
             <form id="hero-enrollment-form" class="registration-form">
               <div class="form-group">
-                <input type="text" id="hero-user-name" name="name" placeholder="Nome Completo" required>
-              </div>
-              
-              <div class="form-group">
-                <input type="email" id="hero-user-email" name="email" placeholder="E-mail Principal" required>
+                <input type="text" id="hero-user-name" name="name" placeholder="Nome Completo" autocomplete="name" required>
               </div>
 
               <div class="form-group">
-                <input type="tel" id="hero-user-whatsapp" name="whatsapp" placeholder="WhatsApp com DDD: (11) 99999-9999" maxlength="15" required>
+                <input type="email" id="hero-user-email" name="email" placeholder="E-mail Principal" autocomplete="email" required>
+              </div>
+
+              <div class="form-group">
+                <input type="tel" id="hero-user-whatsapp" name="whatsapp" placeholder="WhatsApp com DDD: (11) 99999-9999" maxlength="15" autocomplete="tel" required>
               </div>
 
               <div class="form-group">
@@ -163,69 +189,77 @@
               </div>
 
               <button type="submit" class="btn btn-primary btn-block btn-lg btn-glow" id="hero-submit-enroll-btn">
-                Quero me inscrever
+                Quero acessar as aulas
               </button>
             </form>
+
+            <p class="security-text" style="margin-top: 16px; text-align: center; font-size: 0.8rem; opacity: 0.7;">
+              <i data-lucide="shield-check"></i> Seus dados estão protegidos sob a LGPD.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Pain Points / Comparison Section -->
+    <!-- Pain Points / Flow Section -->
     <section id="metodo" class="section-padding comparison-section bg-light-layer">
       <div class="container">
         <div class="section-header text-center reveal">
           <h2 class="section-title">Do dado geográfico ao <span class="gradient-text">mapa pronto para entregar</span></h2>
           <p class="section-desc">
-            Entenda o que fazer em cada etapa e por quê. O workshop conecta os fundamentos do QGIS a um caso aplicado de análise ambiental.
+            Entenda o que fazer em cada etapa e por quê. As aulas ligam os fundamentos do QGIS a um caso real de análise ambiental, entendendo cada decisão.
           </p>
         </div>
 
         <div class="comparison-grid reveal delay-1">
-          <!-- Traditional way -->
+          <!-- Pain points -->
           <div class="comparison-card traditional">
             <h3>Abriu o QGIS e não sabe por onde começar?</h3>
             <p class="card-sub">Da escolha dos dados à apresentação do resultado</p>
             <ul class="comparison-list">
               <li>
                 <i data-lucide="minus" class="list-icon"></i>
-                Qual versão instalar e quais ferramentas usar primeiro?
+                Qual versão do QGIS instalar: a LTR ou a mais recente?
               </li>
               <li>
                 <i data-lucide="minus" class="list-icon"></i>
-                Como escolher o sistema de referência para medir áreas e distâncias?
+                Por que o shapefile que te mandaram não abre?
               </li>
               <li>
                 <i data-lucide="minus" class="list-icon"></i>
-                Onde encontrar dados confiáveis e como organizar as camadas?
+                SIRGAS 2000 geográfico ou UTM: qual usar para medir área sem erro?
               </li>
               <li>
                 <i data-lucide="minus" class="list-icon"></i>
-                Como montar um mapa legível e compartilhar o projeto sem perder arquivos?
+                Onde baixar dados oficiais, como a malha do IBGE e o modelo de terreno ANADEM?
+              </li>
+              <li>
+                <i data-lucide="minus" class="list-icon"></i>
+                Quais elementos não podem faltar num mapa que vai para um relatório?
               </li>
             </ul>
           </div>
 
-          <!-- Ambiental Pro way -->
+          <!-- Workflow -->
           <div class="comparison-card premium-card active-border">
             <h3>Aprenda seguindo um fluxo completo</h3>
-            <p class="card-sub text-cyan">Fundamentos, análise e apresentação no mesmo encontro</p>
+            <p class="card-sub text-cyan">Fundamentos, análise, apresentação e IA, no mesmo projeto</p>
             <ul class="comparison-list">
               <li>
                 <i data-lucide="check" class="list-icon text-cyan"></i>
-                Instalação, configuração do projeto e dados de fontes brasileiras.
+                <span><strong>Fundamentos:</strong> instalação, camadas vetoriais e matriciais, malha do IBGE e referência espacial em SIRGAS 2000 e UTM.</span>
               </li>
               <li>
                 <i data-lucide="check" class="list-icon text-cyan"></i>
-                Edição vetorial e caso aplicado de APP de altitude e declividade.
+                <span><strong>Análise:</strong> APP de altitude e de declividade do Código Florestal com o modelo de terreno ANADEM, e cálculo de área.</span>
               </li>
               <li>
                 <i data-lucide="check" class="list-icon text-cyan"></i>
-                Simbologia, rótulos e layout com os elementos de um mapa profissional.
+                <span><strong>Apresentação:</strong> temas de mapa, mapa de localização e layout com legenda, escala, norte, grade de coordenadas e exportação em alta resolução.</span>
               </li>
               <li>
                 <i data-lucide="check" class="list-icon text-cyan"></i>
-                Exportação em PDF/PNG e entrega organizada em GeoPackage e .qgz.
+                <span><strong>IA:</strong> o QGIS conectado ao Claude via MCP, com conferência do que a IA executou.</span>
               </li>
             </ul>
             <div class="glow-accent-border"></div>
@@ -240,111 +274,128 @@
         <div class="section-header text-center reveal">
           <h2 class="section-title">O caminho até o <span class="gradient-text">seu mapa profissional</span></h2>
           <p class="section-desc">
-            Veja as oito etapas do workshop e o presente com Claude: da primeira camada ao mapa exportado, com atenção à organização dos dados e à qualidade da entrega.
+            São 10 aulas gravadas, 2h18 de vídeo no total: da primeira camada ao mapa exportado, e depois o mesmo trabalho pedido à inteligência artificial.
           </p>
         </div>
 
         <div class="curriculum-accordion-list reveal delay-1">
-          
+
           <div class="accordion-item" id="module-1">
             <button class="accordion-toggle" aria-expanded="false" aria-controls="content-1">
-              <span class="module-number">Parte 1</span>
-              <span class="module-title">Prepare o QGIS para começar</span>
+              <span class="module-number">Aula 01 · 10min19s</span>
+              <span class="module-title">Apresentação do workshop e instalação do QGIS</span>
               <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="accordion-content" id="content-1" aria-hidden="true">
-              <div class="accordion-body"><p>Instale a versão LTR, conheça os painéis Camadas, Navegador e Processamento, organize as barras de ferramentas e faça a configuração inicial do projeto.</p></div>
+              <div class="accordion-body"><p>Veja o que você vai construir ao longo das aulas e deixe o QGIS instalado. Entenda a diferença entre a versão LTR e a mais recente, e qual o Henrique recomenda hoje.</p></div>
             </div>
           </div>
 
           <div class="accordion-item" id="module-2">
             <button class="accordion-toggle" aria-expanded="false" aria-controls="content-2">
-              <span class="module-number">Parte 2</span>
-              <span class="module-title">Escolha o sistema de referência correto</span>
+              <span class="module-number">Aula 02 · 6min52s</span>
+              <span class="module-title">Camadas no QGIS: dados vetoriais e matriciais</span>
               <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="accordion-content" id="content-2" aria-hidden="true">
-              <div class="accordion-body"><p>Entenda SIRGAS 2000 geográfico e UTM, a diferença entre o SRC do projeto e o da camada e a reprojeção on-the-fly. Aprenda quando reprojetar os dados de fato, antes de calcular área e distância.</p></div>
+              <div class="accordion-body"><p>Entenda por que o GIS enxerga o mundo em camadas, e a diferença entre o dado vetorial (uma informação para cada geometria) e o matricial (uma informação para cada pixel).</p></div>
             </div>
           </div>
 
           <div class="accordion-item" id="module-3">
             <button class="accordion-toggle" aria-expanded="false" aria-controls="content-3">
-              <span class="module-number">Parte 3</span>
-              <span class="module-title">Encontre e organize seus dados geográficos</span>
+              <span class="module-number">Aula 03 · 18min14s</span>
+              <span class="module-title">Início do projeto: área de estudo, malha do IBGE e shapefile</span>
               <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="accordion-content" id="content-3" aria-hidden="true">
-              <div class="accordion-body"><p>Trabalhe com shapefile, GeoPackage, GeoTIFF e CSV com coordenadas. Pratique o download de dados em fontes brasileiras, incluindo malhas do IBGE, SICAR/CAR, MapBiomas e INDE.</p></div>
+              <div class="accordion-body"><p>Baixe a malha municipal do IBGE, selecione o município por expressão e entenda os arquivos do shapefile: por que .shp, .dbf e .shx são obrigatórios e por que o .prj faz falta.</p></div>
             </div>
           </div>
 
           <div class="accordion-item" id="module-4">
             <button class="accordion-toggle" aria-expanded="false" aria-controls="content-4">
-              <span class="module-number">Parte 4</span>
-              <span class="module-title">Transforme atributos em informação</span>
+              <span class="module-number">Aula 04 · 19min25s</span>
+              <span class="module-title">Referência espacial: datum, SIRGAS 2000 e zonas UTM</span>
               <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="accordion-content" id="content-4" aria-hidden="true">
-              <div class="accordion-body"><p>Pratique seleção por expressão, filtros e calculadora de campo para calcular área em hectares e comprimento. Faça a união de tabelas por atributo para incorporar informações aos dados geográficos.</p></div>
+              <div class="accordion-body"><p>Entenda datum e sistema de coordenadas e aprenda uma regra prática: área inteira numa zona UTM, use o projetado; área em mais de uma zona, use o geográfico. Configure o projeto e as camadas sem erro de posição e de área.</p></div>
             </div>
           </div>
 
           <div class="accordion-item" id="module-5">
             <button class="accordion-toggle" aria-expanded="false" aria-controls="content-5">
-              <span class="module-number">Parte 5</span>
-              <span class="module-title">Aplique o geoprocessamento a uma análise ambiental</span>
+              <span class="module-number">Aula 05 · 16min34s</span>
+              <span class="module-title">APP no Código Florestal e Modelo Digital de Terreno ANADEM</span>
               <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="accordion-content" id="content-5" aria-hidden="true">
-              <div class="accordion-body"><p>Pratique a edição vetorial e o geoprocessamento essencial em um caso aplicado de APP de altitude e declividade, acompanhando as etapas da análise no QGIS.</p></div>
+              <div class="accordion-body"><p>Leia no Código Florestal o que define a APP de altitude, entenda a diferença entre modelo de superfície e modelo de terreno, baixe o ANADEM, reprojete e monte a visualização do relevo com sombreamento.</p></div>
             </div>
           </div>
 
           <div class="accordion-item" id="module-6">
             <button class="accordion-toggle" aria-expanded="false" aria-controls="content-6">
-              <span class="module-number">Parte 6</span>
-              <span class="module-title">Dê clareza ao mapa com símbolos e rótulos</span>
+              <span class="module-number">Aula 06 · 15min44s</span>
+              <span class="module-title">APP de altitude e de declividade e cálculo de área</span>
               <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="accordion-content" id="content-6" aria-hidden="true">
-              <div class="accordion-body"><p>Configure simbologia categorizada, graduada e por regras, ajuste transparências e crie rótulos com expressões. Salve estilos em QML para reaproveitar em outros projetos.</p></div>
+              <div class="accordion-body"><p>Reclassifique o terreno acima de 1.800 metros e as encostas acima de 45 graus, transforme o resultado em polígono, recorte pelo município e calcule a área.</p></div>
             </div>
           </div>
 
           <div class="accordion-item" id="module-7">
             <button class="accordion-toggle" aria-expanded="false" aria-controls="content-7">
-              <span class="module-number">Parte 7</span>
-              <span class="module-title">Monte um layout pronto para apresentar</span>
+              <span class="module-number">Aula 07 · 11min36s</span>
+              <span class="module-title">Temas de mapa: mapa principal e mapa de localização</span>
               <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="accordion-content" id="content-7" aria-hidden="true">
-              <div class="accordion-body"><p>Monte o mapa principal e o mapa de localização. Inclua legenda, escalas gráfica e numérica, norte, grade de coordenadas e carimbo com fonte dos dados, SRC e responsável técnico.</p></div>
+              <div class="accordion-body"><p>Use os temas de mapa para alternar entre o mapa principal e o de localização sem travar camada, e destaque a área de estudo com uma máscara.</p></div>
             </div>
           </div>
 
           <div class="accordion-item" id="module-8">
             <button class="accordion-toggle" aria-expanded="false" aria-controls="content-8">
-              <span class="module-number">Parte 8</span>
-              <span class="module-title">Exporte o mapa e organize a entrega</span>
+              <span class="module-number">Aula 08 · 8min09s</span>
+              <span class="module-title">Layout de impressão: folha, guias, escala e mapa de localização</span>
               <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="accordion-content" id="content-8" aria-hidden="true">
-              <div class="accordion-body"><p>Exporte o mapa em PDF ou PNG com resolução adequada. Organize os dados em GeoPackage e salve o projeto .qgz com caminhos relativos para compartilhar os arquivos sem quebrar as referências.</p></div>
+              <div class="accordion-body"><p>Monte a folha com margens por guias, insira o mapa principal e o de localização, a escala gráfica e numérica, o norte e o título.</p></div>
             </div>
           </div>
 
           <div class="accordion-item" id="module-9">
             <button class="accordion-toggle" aria-expanded="false" aria-controls="content-9">
-              <span class="module-number">Presente</span>
-              <span class="module-title">QGIS com Claude: automação com conferência dos resultados</span>
+              <span class="module-number">Aula 09 · 14min25s</span>
+              <span class="module-title">Layout de impressão: legenda, informações cartográficas, grade e exportação</span>
               <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="accordion-content" id="content-9" aria-hidden="true">
-              <div class="accordion-body"><p>Aprenda a conectar o QGIS ao Claude para realizar análises e criar mapas por comandos em linguagem natural, automatizando os cliques. Acompanhe como auditar as operações e validar os resultados.</p></div>
+              <div class="accordion-body"><p>Complete legenda, referência espacial, base cartográfica, elaboração e grade de coordenadas, e exporte o mapa na resolução certa para o relatório.</p></div>
             </div>
           </div>
 
+          <div class="accordion-item" id="module-10">
+            <button class="accordion-toggle" aria-expanded="false" aria-controls="content-10">
+              <span class="module-number">Aula 10 · 17min18s</span>
+              <span class="module-title">QGIS com inteligência artificial: integração via MCP</span>
+              <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="accordion-content" id="content-10" aria-hidden="true">
+              <div class="accordion-body"><p>Conecte o QGIS ao Claude via MCP, peça o mapa inteiro em linguagem natural e compare o resultado da IA com o mapa que você fez à mão.</p></div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="curriculum-cta text-center reveal">
+          <button type="button" class="btn btn-primary btn-lg btn-glow open-modal-btn">
+            Quero acessar as aulas <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </button>
         </div>
       </div>
     </section>
@@ -353,7 +404,7 @@
     <section id="depoimentos" class="section-padding testimonials-section bg-light-layer">
       <div class="container">
         <div class="section-header text-center reveal">
-          <h2 class="section-title">Depoimentos dos <span class="gradient-text">Nossos Alunos</span></h2>
+          <h2 class="section-title">Depoimentos dos <span class="gradient-text">nossos alunos</span></h2>
           <p class="section-desc">
             Conheça as experiências de alunos com os treinamentos da Ambiental Pro.
           </p>
@@ -436,7 +487,7 @@
       <div class="glow-bg-radial accent-glow"></div>
       <div class="container">
         <div class="section-header text-center reveal">
-          <h2 class="section-title">Projetos <span class="gradient-text">Criados por Alunos</span></h2>
+          <h2 class="section-title">Projetos <span class="gradient-text">criados por alunos</span></h2>
           <p class="section-desc">
             Conheça alguns projetos desenvolvidos por alunos nos treinamentos da Ambiental Pro.
           </p>
@@ -476,15 +527,22 @@
       </div>
     </section>
 
-    <!-- Vibecoding Highlight Section -->
-    <section id="vibecoding" class="section-padding vibecoding-section bg-light-layer">
+    <!-- QGIS com Claude (aula 10) -->
+    <section id="qgis-com-ia" class="section-padding vibecoding-section bg-light-layer">
       <div class="container grid-2">
         <div class="vibecoding-text reveal">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            <span class="badge-text">Aula 10</span>
+          </div>
           <div class="section-header">
-            <h2 class="section-title">Presente: peça ao <span class="gradient-text">Claude</span> para trabalhar com o QGIS</h2>
+            <h2 class="section-title">Peça ao <span class="gradient-text">Claude</span> para trabalhar no QGIS. E saiba conferir o que ele fez.</h2>
           </div>
           <p class="vibecoding-body-text">
-            Depois de conhecer as etapas no QGIS, veja como conectar o software ao <strong>Claude</strong> e solicitar análises e mapas com suas próprias palavras. Aprenda também a conferir o que a IA executou e validar o resultado antes de usar na entrega.
+            Depois de fazer cada etapa à mão, você conecta o QGIS ao <strong>Claude</strong> e pede o mapa com as suas palavras. Na aula, um único pedido em português gerou o mapa hipsométrico de Itamonte com as APPs de altitude e de declividade no layout.
+          </p>
+          <p class="vibecoding-body-text">
+            E aqui entra o motivo de aprender o manual primeiro: a IA usou um modelo de superfície, que inclui a copa das árvores, e ela mesma indicou que o certo seria refazer com o modelo de terreno ANADEM. Quem fez o caminho à mão percebe na hora.
           </p>
           <div class="features-checklist">
             <div class="checklist-item">
@@ -493,17 +551,20 @@
             </div>
             <div class="checklist-item">
               <i data-lucide="check" class="check-icon"></i>
-              <span>Automatize tarefas que exigiriam vários cliques</span>
+              <span>Automatize etapas sem clicar em cada ferramenta</span>
             </div>
             <div class="checklist-item">
               <i data-lucide="check" class="check-icon"></i>
-              <span>Confira as operações e valide os resultados da IA</span>
+              <span>Audite as operações e valide o resultado antes de usar na entrega</span>
             </div>
           </div>
+          <p class="vibecoding-support-text">
+            O passo a passo é mostrado com o Claude e vale também para o Codex e o Google Antigravity, que tem uso gratuito com limites.
+          </p>
         </div>
         <div class="vibecoding-visual reveal delay-1">
           <div class="vibe-card glassmorphism">
-            <img src="/claudeqgis.webp" alt="Claude + QGIS" style="width: 100%; display: block; border-radius: inherit;">
+            <img src="/claudeqgis.webp" alt="QGIS conectado ao Claude" style="width: 100%; display: block; border-radius: inherit;">
           </div>
         </div>
       </div>
@@ -514,23 +575,23 @@
       <div class="container grid-2">
         <div class="instructor-image-wrapper reveal">
           <div class="photo-glow-border">
-            <img src="/foto-henrique.jpg" alt="Henrique — Diretor Pedagógico da Ambiental Pro" class="instructor-photo">
+            <img src="/foto-henrique.jpg" alt="Henrique, diretor pedagógico da Ambiental Pro" class="instructor-photo">
             <div class="floating-accent-box">
               <span class="floating-number">80k+</span>
-              <span class="floating-label">Alunos Treinados</span>
+              <span class="floating-label">Alunos treinados</span>
             </div>
           </div>
         </div>
-        
+
         <div class="instructor-text reveal delay-1">
           <h2 class="instructor-title">Aprenda com Henrique, diretor pedagógico da Ambiental Pro</h2>
-          
+
           <div class="instructor-desc">
             <p>
               Henrique é sócio fundador e diretor pedagógico da Ambiental Pro. Sua abordagem conecta os conceitos às decisões de um projeto: quais dados usar, como analisar e como apresentar o resultado.
             </p>
             <p>
-              Neste workshop, ele vai conduzir um fluxo de trabalho no QGIS, da configuração inicial à exportação do mapa, e mostrar como incorporar a IA com atenção à conferência das operações.
+              Nas aulas, ele conduz um fluxo de trabalho no QGIS, da configuração inicial à exportação do mapa, e mostra como incorporar a IA com atenção à conferência das operações.
             </p>
           </div>
 
@@ -541,20 +602,14 @@
               </div>
               <p>Sócio fundador da Ambiental Pro.</p>
             </div>
-            
+
             <div class="bullet-card glassmorphism">
               <div class="bullet-icon-wrapper">
                 <i data-lucide="users"></i>
               </div>
               <p>Treinou mais de 80.000 pessoas nos últimos 7 anos.</p>
             </div>
-            
-            <div class="bullet-card glassmorphism">
-              <div class="bullet-icon-wrapper">
-                <i data-lucide="star"></i>
-              </div>
-              <p>Estruturou formações chanceladas com nota máxima (5) no MEC.</p>
-            </div>
+
           </div>
         </div>
       </div>
@@ -562,11 +617,11 @@
 
     <!-- Certificate Section -->
     <section id="certificado" class="section-padding certificate-section bg-light-layer">
-      <div class="container grid-2">
+      <div class="container" style="max-width: 760px;">
         <div class="certificate-text reveal">
           <h2 class="section-title">Registre seu aprendizado com um <span class="gradient-text">certificado de 3 horas</span></h2>
           <p class="section-desc-left">
-            O workshop inclui certificado de participação emitido pela <strong>Ambiental Pro</strong>, com carga horária de 3 horas, para registrar essa etapa da sua formação.
+            O workshop inclui certificado de participação emitido pela <strong>Ambiental Pro</strong>, com carga horária de 3 horas, para registrar essa etapa da sua formação. O certificado é liberado quando você conclui as 10 aulas.
           </p>
           <div class="certificate-benefits">
             <div class="benefit-card-detailed">
@@ -574,18 +629,18 @@
                 <i data-lucide="clock"></i>
               </div>
               <div class="benefit-info">
-                <h3>Carga Horária de 3 Horas</h3>
-                <p>Um encontro ao vivo, das 17h às 20h, dedicado à prática no QGIS.</p>
+                <h3>Carga horária de 3 horas</h3>
+                <p>Certificado de participação com a carga horária do workshop.</p>
               </div>
             </div>
-            
+
             <div class="benefit-card-detailed">
               <div class="benefit-icon-wrapper">
                 <i data-lucide="shield-check"></i>
               </div>
               <div class="benefit-info">
                 <h3>Emitido pela Ambiental Pro</h3>
-                <p>Certificado de participação com a identificação do workshop, a carga horária e os temas abordados.</p>
+                <p>Com a identificação do workshop, a carga horária e os temas abordados.</p>
               </div>
             </div>
 
@@ -594,18 +649,15 @@
                 <i data-lucide="award"></i>
               </div>
               <div class="benefit-info">
-                <h3>Aprendizado aplicado</h3>
-                <p>Leve o fluxo apresentado no encontro para seus próximos projetos de análise e produção de mapas.</p>
+                <h3>Fluxo para os seus projetos</h3>
+                <p>Leve o fluxo das aulas para seus próximos projetos de análise e produção de mapas.</p>
               </div>
             </div>
           </div>
         </div>
-        
-        <div class="certificate-visual reveal delay-1">
-          <div class="certificate-mockup-wrapper lightbox-trigger">
-            <img src="/certificado.webp" alt="Modelo do certificado de participação do Workshop QGIS na Prática, com carga horária de 3 horas" class="certificate-img">
-          </div>
-        </div>
+
+        <!-- [PLACEHOLDER_CERTIFICADO] O modelo antigo (/certificado.webp) tem "ARTIFICAL" e os temas do ao vivo.
+             Volte com a imagem quando o design entregar o modelo novo. -->
       </div>
     </section>
 
@@ -615,23 +667,35 @@
       <div class="container pricing-layout">
         <div class="section-header reveal">
           <h2 class="section-title">Dê o próximo passo no <span class="gradient-text">QGIS, com prática e direção</span></h2>
-          <p class="section-desc">Reserve o dia 9 de dezembro: das 17h às 20h (horário de Brasília), vamos percorrer as etapas de um projeto no QGIS, dos dados ao mapa final.</p>
+          <p class="section-desc">Assista no seu ritmo e percorra as etapas de um projeto no QGIS, dos dados ao mapa final, com a IA no fim do caminho.</p>
             <div class="pricing-features">
               <div class="feature-item">
                 <i data-lucide="check-circle-2"></i>
-                <span><strong>3 horas de workshop ao vivo</strong> com atividades práticas</span>
+                <span><strong>10 aulas gravadas</strong> na área de membros, do projeto vazio ao mapa com IA</span>
               </div>
               <div class="feature-item">
                 <i data-lucide="check-circle-2"></i>
-                <span><strong>Fluxo completo no QGIS</strong> da instalação à exportação do mapa</span>
+                <span><strong>Certificado de participação</strong> de 3 horas</span>
               </div>
               <div class="feature-item">
                 <i data-lucide="check-circle-2"></i>
-                <span><strong>Certificado de participação</strong> de 3 horas incluso</span>
+                <span><strong>Apostila</strong> com o resumo completo das aulas, da instalação ao layout final, com glossário</span>
               </div>
               <div class="feature-item">
                 <i data-lucide="check-circle-2"></i>
-                <span><strong>Presente com Claude</strong> para automatizar análises e mapas com validação</span>
+                <span><strong>Ebook de profissões</strong></span>
+              </div>
+              <div class="feature-item">
+                <i data-lucide="check-circle-2"></i>
+                <span><strong>Modelos de portfólios</strong></span>
+              </div>
+              <div class="feature-item">
+                <i data-lucide="check-circle-2"></i>
+                <span><strong>Voucher individual</strong> para usar em qualquer capacitação da Ambiental Pro, liberado ao concluir as 10 aulas</span>
+              </div>
+              <div class="feature-item">
+                <i data-lucide="check-circle-2"></i>
+                <span><strong>Acesso vitalício</strong></span>
               </div>
             </div>
         </div>
@@ -640,21 +704,23 @@
           <div class="pricing-card-premium glassmorphism">
             <div class="card-glow-top"></div>
             <div class="pricing-header">
-              <h3>Workshop prático de QGIS</h3>
-              <p>Do Zero ao Mapa Profissional (+ Inteligência Artificial)</p>
+              <h3>Workshop QGIS na Prática</h3>
+              <p>Do zero ao mapa profissional (+ inteligência artificial)</p>
             </div>
             <div class="price-box">
+              <span class="price-installments">Em até 12x de R$ 6,70 no cartão (com juros)</span>
+              <span class="price-or">ou</span>
               <div class="current-price">
-                <span class="currency">R$ </span>39,00
+                <span class="currency">R$ </span>67,00
               </div>
-              <span class="price-detail">Pagamento único</span>
+              <span class="price-detail">à vista</span>
             </div>
             <div class="pricing-action">
               <button class="btn btn-primary btn-block btn-lg btn-glow open-modal-btn">
-                Quero participar do workshop <i data-lucide="arrow-right"></i>
+                Quero acessar as aulas <i data-lucide="arrow-right"></i>
               </button>
               <span class="pricing-guarantee">
-                <i data-lucide="shield-check"></i> Garantia incondicional de 7 dias
+                <i data-lucide="shield-check"></i> Garantia de 7 dias
               </span>
             </div>
           </div>
@@ -666,12 +732,12 @@
     <section id="faq" class="section-padding faq-section bg-light-layer">
       <div class="container max-w-lg">
         <div class="section-header text-center reveal">
-          <h2 class="section-title">Perguntas <span class="gradient-text">Frequentes</span></h2>
-          <p class="section-desc">Confira os detalhes para participar e acompanhar a prática.</p>
+          <h2 class="section-title">Perguntas <span class="gradient-text">frequentes</span></h2>
+          <p class="section-desc">Confira os detalhes para acessar as aulas e acompanhar a prática.</p>
         </div>
 
         <div class="faq-accordion-list reveal delay-1">
-          
+
           <div class="faq-item">
             <button class="faq-toggle" aria-expanded="false" aria-controls="faq-content-1">
               <span>Preciso ter experiência com QGIS ou programação?</span>
@@ -679,67 +745,79 @@
             </button>
             <div class="faq-content" id="faq-content-1" aria-hidden="true">
               <div class="faq-body">
-                <p>Não é necessário ter experiência com QGIS nem saber programar. Vamos começar pela instalação, pela interface e pela configuração do projeto antes de avançar para os dados, a análise e o mapa. No presente com Claude, você verá como solicitar operações em linguagem natural e conferir os resultados.</p>
+                <p>Não é preciso ter experiência com QGIS nem saber programar. A aula 01 começa pela instalação, e o projeto sai de uma tela vazia, uma etapa por vez. Na aula 10, você pede as operações à IA em linguagem natural e confere os resultados.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-toggle" aria-expanded="false" aria-controls="faq-content-2">
-              <span>O workshop oferece certificado?</span>
+              <span>O workshop tem certificado?</span>
               <span class="faq-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="faq-content" id="faq-content-2" aria-hidden="true">
               <div class="faq-body">
-                <p>Sim. O workshop inclui certificado de participação de 3 horas, emitido pela Ambiental Pro.</p>
+                <p>Sim. O workshop inclui certificado de participação de 3 horas, emitido pela Ambiental Pro. Ele é liberado quando você conclui as 10 aulas.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-toggle" aria-expanded="false" aria-controls="faq-content-3">
-              <span>Quando acontece o workshop e quanto tempo dura?</span>
+              <span>Por quanto tempo tenho acesso?</span>
               <span class="faq-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="faq-content" id="faq-content-3" aria-hidden="true">
               <div class="faq-body">
-                <p>O workshop acontece ao vivo em 09/12/2026, das 17h às 20h (horário de Brasília), em um único encontro de três horas.</p>
+                <p>O acesso é vitalício. Você assiste às aulas quantas vezes quiser, no seu ritmo.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-toggle" aria-expanded="false" aria-controls="faq-content-4">
-              <span>O que preciso para acompanhar as atividades?</span>
+              <span>Como recebo o acesso?</span>
               <span class="faq-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="faq-content" id="faq-content-4" aria-hidden="true">
               <div class="faq-body">
-                <p>Tenha um computador para instalar o QGIS e acesso à internet para acompanhar o evento e baixar os dados. Vamos orientar a instalação da versão LTR e a configuração inicial do projeto durante o workshop.</p>
+                <p>Assim que o pagamento é confirmado, você recebe por e-mail o link da área de membros. Na área de membros, use o mesmo e-mail da matrícula, crie sua senha e responda um diagnóstico rápido. Depois disso, sua trilha fica liberada.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-toggle" aria-expanded="false" aria-controls="faq-content-5">
-              <span>Terei suporte durante o workshop?</span>
+              <span>Posso assistir no celular?</span>
               <span class="faq-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="faq-content" id="faq-content-5" aria-hidden="true">
               <div class="faq-body">
-                <p>Sim! Você terá o suporte da equipe da Ambiental Pro durante as atividades práticas do workshop.</p>
+                <p>Sim, as aulas abrem no celular. Para praticar, use um computador com o QGIS instalado e acesso à internet para baixar os dados.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-toggle" aria-expanded="false" aria-controls="faq-content-6">
-              <span>Como funciona a garantia incondicional?</span>
+              <span>O que preciso para acompanhar as atividades?</span>
               <span class="faq-icon"><i data-lucide="chevron-down"></i></span>
             </button>
             <div class="faq-content" id="faq-content-6" aria-hidden="true">
               <div class="faq-body">
-                <p>Você pode solicitar o reembolso integral em até 7 dias corridos a partir da inscrição. Basta enviar um e-mail ou uma mensagem à equipe da Ambiental Pro.</p>
+                <p>Um computador para instalar o QGIS, que é gratuito, e acesso à internet para baixar os dados oficiais usados nas aulas. Para a aula 10, você precisa de uma ferramenta de IA conectada ao QGIS: o Henrique usa o Claude, e o mesmo passo a passo funciona no Codex e no Google Antigravity, que tem uso gratuito com limites.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-toggle" aria-expanded="false" aria-controls="faq-content-7">
+              <span>Como funciona a garantia?</span>
+              <span class="faq-icon"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="faq-content" id="faq-content-7" aria-hidden="true">
+              <div class="faq-body">
+                <p>Você tem 7 dias, contados da compra, para pedir o reembolso integral.</p>
               </div>
             </div>
           </div>
@@ -758,7 +836,7 @@
         <p>Geotecnologia na prática: dos dados à análise, da análise ao mapa.</p>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 Ambiental Pro. Todos os direitos reservados. CNPJ: 36.701.725/0001-54</p>
+        <p>&copy; 2027 Ambiental Pro. Todos os direitos reservados. CNPJ: 36.701.725/0001-54</p>
         <div class="footer-links">
           <a href="#">Políticas de Privacidade</a>
           <a href="#">Termos de Uso</a>
@@ -768,7 +846,7 @@
   </footer>
 
   <button type="button" class="btn btn-primary btn-glow mobile-enrollment-btn open-modal-btn" aria-haspopup="dialog" aria-controls="enrollment-modal">
-    Quero me inscrever <i data-lucide="arrow-right" aria-hidden="true"></i>
+    Quero acessar as aulas <i data-lucide="arrow-right" aria-hidden="true"></i>
   </button>
 
   <!-- Enrollment Form Modal -->
@@ -780,23 +858,23 @@
         <button class="modal-close" aria-label="Fechar Modal">
           <i data-lucide="x"></i>
         </button>
-        
+
         <div class="modal-header text-center">
-          <h2 class="card-title">Garanta sua vaga no Workshop de QGIS</h2>
-          <p class="card-subtitle">Ao vivo em 09/12/2026, das 17h às 20h (horário de Brasília).</p>
+          <h2 class="card-title">Garanta seu acesso ao Workshop QGIS na Prática</h2>
+          <p class="card-subtitle">10 aulas gravadas para assistir no seu ritmo.</p>
         </div>
 
         <form id="enrollment-form" class="registration-form">
           <div class="form-group">
-            <input type="text" id="user-name" name="name" placeholder="Nome Completo" required>
-          </div>
-          
-          <div class="form-group">
-            <input type="email" id="user-email" name="email" placeholder="E-mail Principal" required>
+            <input type="text" id="user-name" name="name" placeholder="Nome Completo" autocomplete="name" required>
           </div>
 
           <div class="form-group">
-            <input type="tel" id="user-whatsapp" name="whatsapp" placeholder="WhatsApp com DDD: (11) 99999-9999" maxlength="15" required>
+            <input type="email" id="user-email" name="email" placeholder="E-mail Principal" autocomplete="email" required>
+          </div>
+
+          <div class="form-group">
+            <input type="tel" id="user-whatsapp" name="whatsapp" placeholder="WhatsApp com DDD: (11) 99999-9999" maxlength="15" autocomplete="tel" required>
           </div>
 
           <div class="form-group">
@@ -812,7 +890,7 @@
           </div>
 
           <button type="submit" class="btn btn-primary btn-block btn-lg btn-glow" id="submit-enroll-btn">
-            Quero me inscrever
+            Quero acessar as aulas
           </button>
         </form>
 
