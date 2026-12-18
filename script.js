@@ -212,11 +212,10 @@ function initEnrollmentForm() {
   const forms = document.querySelectorAll('#enrollment-form, #hero-enrollment-form');
   if (forms.length === 0) return;
 
-  // [PLACEHOLDER_CHECKOUT_VOOMP_QGIS_PERPETUO] O produto perpétuo ainda não foi criado na Voomp.
-  // Troque o valor abaixo pelo link da oferta (https://pay.voompcreators.com.br/...) quando a equipe criar.
-  // Enquanto for o placeholder, o formulário envia os dados, mas não redireciona: mostra "em breve".
+  // Oferta perpétua de R$ 67,00 na Voomp (link enviado pelo Henrique em 18/12/2026).
+  // Se o link voltar a ser o placeholder, o formulário envia os dados, mas não redireciona: mostra "em breve".
   const CHECKOUT_PLACEHOLDER = '[PLACEHOLDER_CHECKOUT_VOOMP_QGIS_PERPETUO]';
-  const CHECKOUT_URL = '[PLACEHOLDER_CHECKOUT_VOOMP_QGIS_PERPETUO]';
+  const CHECKOUT_URL = 'https://pay.voompcreators.com.br/5iKtjhJGX8tL6cik/offer/IwsGnh';
   const checkoutReady = CHECKOUT_URL !== CHECKOUT_PLACEHOLDER && /^https:\/\//.test(CHECKOUT_URL);
   const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
 
