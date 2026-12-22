@@ -3,10 +3,14 @@
 <head>
   <script src="/attribution.js"></script>
   <!-- Google Tag Manager -->
+  <!-- O gtm.js entra depois que a página carrega (ou no primeiro toque). Eventos enviados antes ficam na fila do dataLayer. -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  new Date().getTime(),event:'gtm.js'});var done=false,ev=['pointerdown','keydown','touchstart','scroll'];
+  function load(){if(done)return;done=true;ev.forEach(function(e){w.removeEventListener(e,load)});
+  var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);}
+  ev.forEach(function(e){w.addEventListener(e,load,{passive:true})});
+  if(d.readyState==='complete')load();else w.addEventListener('load',load);setTimeout(load,3000);
   })(window,document,'script','dataLayer','GTM-MTZ9NFFN');</script>
   <!-- End Google Tag Manager -->
 
@@ -73,16 +77,14 @@
   <!-- Favicon -->
   <link rel="icon" type="image/webp" href="/favicon.webp">
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://connect.facebook.net">
+  <!-- Fontes no próprio site -->
+  <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="/styles.css">
 
-  <!-- Lucide Icons CDN -->
-  <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -104,7 +106,7 @@
   <header id="main-header" class="site-header">
     <div class="container header-container">
       <div class="logo-wrapper">
-        <img src="/logo-workshop-qgis.webp" alt="Logo do Workshop QGIS na Prática" class="site-logo">
+        <img src="/logo-workshop-qgis-330.webp" width="330" height="228" alt="Logo do Workshop QGIS na Prática" class="site-logo">
       </div>
       <nav class="nav-menu" id="site-nav">
         <ul>
@@ -412,38 +414,38 @@
 
         <div class="inside-platform reveal delay-1">
           <figure class="inside-card inside-card-wide lightbox-trigger">
-            <img src="/por-dentro/plataforma-aulas.webp" alt="Área de membros do Workshop QGIS: lista das 10 aulas, player e progresso" loading="lazy" width="2160" height="1350">
+            <img src="/por-dentro/plataforma-aulas.webp" srcset="/por-dentro/plataforma-aulas-800.webp 800w, /por-dentro/plataforma-aulas.webp 2160w" sizes="(max-width: 767px) 266px, 560px" alt="Área de membros do Workshop QGIS: lista das 10 aulas, player e progresso" loading="lazy" decoding="async" width="2160" height="1350">
             <figcaption>Área de membros: as 10 aulas, o player e o seu progresso em uma tela</figcaption>
           </figure>
           <figure class="inside-card lightbox-trigger">
-            <img src="/por-dentro/plataforma-acesso.webp" alt="Primeiro acesso à área de membros com a trilha liberada" loading="lazy" width="1440" height="900">
+            <img src="/por-dentro/plataforma-acesso.webp" srcset="/por-dentro/plataforma-acesso-800.webp 800w, /por-dentro/plataforma-acesso.webp 1440w" sizes="(max-width: 767px) 266px, 560px" alt="Primeiro acesso à área de membros com a trilha liberada" loading="lazy" decoding="async" width="1440" height="900">
             <figcaption>Primeiro acesso: crie sua senha e a trilha fica liberada</figcaption>
           </figure>
         </div>
 
         <div class="inside-grid reveal delay-1">
           <figure class="inside-card lightbox-trigger">
-            <img src="/por-dentro/aula-1.webp" alt="Área de estudo recortada a partir da malha de municípios do IBGE" loading="lazy" width="1280" height="720">
+            <img src="/por-dentro/aula-1.webp" srcset="/por-dentro/aula-1-800.webp 800w, /por-dentro/aula-1.webp 1280w" sizes="(max-width: 767px) 266px, 560px" alt="Área de estudo recortada a partir da malha de municípios do IBGE" loading="lazy" decoding="async" width="1280" height="720">
             <figcaption>Área de estudo recortada a partir da malha de municípios do IBGE</figcaption>
           </figure>
           <figure class="inside-card lightbox-trigger">
-            <img src="/por-dentro/aula-6.webp" alt="MDT ou MDS: qual modelo de elevação usar na APP" loading="lazy" width="1280" height="720">
+            <img src="/por-dentro/aula-6.webp" srcset="/por-dentro/aula-6-800.webp 800w, /por-dentro/aula-6.webp 1280w" sizes="(max-width: 767px) 266px, 560px" alt="MDT ou MDS: qual modelo de elevação usar na APP" loading="lazy" decoding="async" width="1280" height="720">
             <figcaption>MDT ou MDS: qual modelo de elevação usar na APP</figcaption>
           </figure>
           <figure class="inside-card lightbox-trigger">
-            <img src="/por-dentro/aula-2.webp" alt="Modelo Digital de Terreno ANADEM no QGIS" loading="lazy" width="1280" height="720">
+            <img src="/por-dentro/aula-2.webp" srcset="/por-dentro/aula-2-800.webp 800w, /por-dentro/aula-2.webp 1280w" sizes="(max-width: 767px) 266px, 560px" alt="Modelo Digital de Terreno ANADEM no QGIS" loading="lazy" decoding="async" width="1280" height="720">
             <figcaption>Modelo Digital de Terreno ANADEM no QGIS</figcaption>
           </figure>
           <figure class="inside-card lightbox-trigger">
-            <img src="/por-dentro/aula-3.webp" alt="APP de altitude e de declividade sobre o relevo" loading="lazy" width="1280" height="720">
+            <img src="/por-dentro/aula-3.webp" srcset="/por-dentro/aula-3-800.webp 800w, /por-dentro/aula-3.webp 1280w" sizes="(max-width: 767px) 266px, 560px" alt="APP de altitude e de declividade sobre o relevo" loading="lazy" decoding="async" width="1280" height="720">
             <figcaption>APP de altitude e de declividade sobre o relevo</figcaption>
           </figure>
           <figure class="inside-card lightbox-trigger">
-            <img src="/por-dentro/aula-4.webp" alt="APP destacada sobre o modelo de elevação" loading="lazy" width="1280" height="720">
+            <img src="/por-dentro/aula-4.webp" srcset="/por-dentro/aula-4-800.webp 800w, /por-dentro/aula-4.webp 1280w" sizes="(max-width: 767px) 266px, 560px" alt="APP destacada sobre o modelo de elevação" loading="lazy" decoding="async" width="1280" height="720">
             <figcaption>APP destacada sobre o modelo de elevação</figcaption>
           </figure>
           <figure class="inside-card lightbox-trigger">
-            <img src="/por-dentro/aula-5.webp" alt="Layout final com legenda, escala e mapa de localização" loading="lazy" width="1280" height="720">
+            <img src="/por-dentro/aula-5.webp" srcset="/por-dentro/aula-5-800.webp 800w, /por-dentro/aula-5.webp 1280w" sizes="(max-width: 767px) 266px, 560px" alt="Layout final com legenda, escala e mapa de localização" loading="lazy" decoding="async" width="1280" height="720">
             <figcaption>Layout final com legenda, escala e mapa de localização</figcaption>
           </figure>
         </div>
@@ -547,7 +549,7 @@
           <!-- Mapa 1 -->
           <div class="student-map-card glassmorphism lightbox-trigger">
             <div class="student-map-image-wrapper">
-              <img src="/mapas/1.jpeg" alt="Projeto criado por aluno 1" loading="lazy">
+              <img src="/mapas/1.webp" srcset="/mapas/1-800.webp 800w, /mapas/1.webp 1600w" sizes="(max-width: 767px) 266px, 400px" alt="Projeto criado por aluno 1" loading="lazy" decoding="async">
               <div class="student-map-overlay">
                 <span class="zoom-btn"><i data-lucide="zoom-in"></i> Ampliar</span>
               </div>
@@ -557,7 +559,7 @@
           <!-- Mapa 2 -->
           <div class="student-map-card glassmorphism lightbox-trigger">
             <div class="student-map-image-wrapper">
-              <img src="/mapas/2.jpeg" alt="Projeto criado por aluno 2" loading="lazy">
+              <img src="/mapas/2.webp" srcset="/mapas/2-800.webp 800w, /mapas/2.webp 1600w" sizes="(max-width: 767px) 266px, 400px" alt="Projeto criado por aluno 2" loading="lazy" decoding="async">
               <div class="student-map-overlay">
                 <span class="zoom-btn"><i data-lucide="zoom-in"></i> Ampliar</span>
               </div>
@@ -567,7 +569,7 @@
           <!-- Mapa 3 -->
           <div class="student-map-card glassmorphism lightbox-trigger">
             <div class="student-map-image-wrapper">
-              <img src="/mapas/3.jpeg" alt="Projeto criado por aluno 3" loading="lazy">
+              <img src="/mapas/3.webp" srcset="/mapas/3-800.webp 800w, /mapas/3.webp 1600w" sizes="(max-width: 767px) 266px, 400px" alt="Projeto criado por aluno 3" loading="lazy" decoding="async">
               <div class="student-map-overlay">
                 <span class="zoom-btn"><i data-lucide="zoom-in"></i> Ampliar</span>
               </div>
@@ -614,7 +616,7 @@
         </div>
         <div class="vibecoding-visual reveal delay-1">
           <div class="vibe-card glassmorphism">
-            <img src="/claudeqgis.webp" alt="QGIS conectado ao Claude" style="width: 100%; display: block; border-radius: inherit;">
+            <img src="/claudeqgis.webp" srcset="/claudeqgis-800.webp 800w, /claudeqgis.webp 1681w" sizes="(max-width: 767px) 266px, 560px" alt="QGIS conectado ao Claude" width="1681" height="915" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block; border-radius: inherit;">
           </div>
         </div>
       </div>
@@ -625,7 +627,7 @@
       <div class="container grid-2">
         <div class="instructor-image-wrapper reveal">
           <div class="photo-glow-border">
-            <img src="/foto-henrique.jpg" alt="Henrique, diretor pedagógico da Ambiental Pro" class="instructor-photo">
+            <img src="/foto-henrique.webp" srcset="/foto-henrique-800.webp 800w, /foto-henrique.webp 1200w" sizes="(max-width: 767px) 266px, 480px" width="1200" height="1884" loading="lazy" decoding="async" alt="Henrique, diretor pedagógico da Ambiental Pro" class="instructor-photo">
             <div class="floating-accent-box">
               <span class="floating-number">80k+</span>
               <span class="floating-label">Alunos treinados</span>
@@ -882,7 +884,7 @@
   <footer class="site-footer">
     <div class="container footer-container">
       <div class="footer-brand">
-        <img src="/logo-workshop-qgis.webp" alt="Logo do Workshop QGIS na Prática" class="footer-logo">
+        <img src="/logo-workshop-qgis-330.webp" width="330" height="228" alt="Logo do Workshop QGIS na Prática" class="footer-logo">
         <p>Geotecnologia na prática: dos dados à análise, da análise ao mapa.</p>
       </div>
       <div class="footer-bottom">

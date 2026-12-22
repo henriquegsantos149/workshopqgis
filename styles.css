@@ -1,3 +1,19 @@
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/outfit-latin.woff2') format('woff2');
+}
+
 /* Design System & Variables */
 :root {
   --color-primary: #287d36;
@@ -368,6 +384,7 @@ a {
 }
 
 .site-logo {
+  width: auto;
   height: 40px;
   display: block;
   transition: transform var(--transition-fast);
@@ -464,7 +481,7 @@ a {
   padding-top: 100px;
   padding-bottom: 40px;
   position: relative;
-  background-image: linear-gradient(to bottom, rgba(9, 13, 14, 0.7) 0%, rgba(9, 16, 11, 0.97) 100%), url('/hero-bg.webp');
+  background-image: linear-gradient(to bottom, rgba(9, 13, 14, 0.7) 0%, rgba(9, 16, 11, 0.97) 100%), url('/hero-bg-mobile.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -472,6 +489,7 @@ a {
 
 @media (min-width: 992px) {
   .hero-section {
+    background-image: linear-gradient(to bottom, rgba(9, 13, 14, 0.7) 0%, rgba(9, 16, 11, 0.97) 100%), url('/hero-bg-desktop.webp');
     padding-top: 120px;
     padding-bottom: 80px;
   }
@@ -1138,6 +1156,7 @@ a {
 
 .instructor-photo {
   width: 100%;
+  height: auto;
   display: block;
   border-radius: calc(var(--radius-lg) - 6px);
   object-fit: cover;
@@ -1470,6 +1489,7 @@ a {
 }
 
 .footer-logo {
+  width: auto;
   height: 36px;
   margin-bottom: 16px;
 }
@@ -1521,6 +1541,13 @@ a {
 .reveal.active {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* A primeira tela aparece na hora, sem esperar o JavaScript. */
+.hero-section .reveal {
+  opacity: 1;
+  transform: none;
+  transition: none;
 }
 
 .delay-1 {
