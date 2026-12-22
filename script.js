@@ -1,9 +1,10 @@
-// Initialize Lucide Icons
-document.addEventListener('DOMContentLoaded', () => {
-  if (typeof lucide !== 'undefined') {
-    lucide.createIcons();
-  }
+import { createIcons, Loader, Menu, X } from 'lucide';
 
+// Os ícones do HTML já saem prontos do build (vite.config.js).
+// Aqui ficam só os que mudam depois: menu, fechar e carregando.
+const renderIcons = () => createIcons({ icons: { Loader, Menu, X } });
+
+document.addEventListener('DOMContentLoaded', () => {
   initHeader();
   initMobileMenu();
   initCurriculumAccordion();
@@ -70,16 +71,16 @@ function initMobileMenu() {
 
   const toggleMenu = () => {
     const isOpen = navMenu.classList.toggle('open');
-    const icon = toggleBtn.querySelector('i');
+    const icon = toggleBtn.querySelector('svg');
     
     // Update icon between menu and x
-    if (icon && typeof lucide !== 'undefined') {
+    if (icon) {
       if (isOpen) {
         toggleBtn.innerHTML = '<i data-lucide="x"></i>';
       } else {
         toggleBtn.innerHTML = '<i data-lucide="menu"></i>';
       }
-      lucide.createIcons();
+      renderIcons();
     }
   };
 
@@ -234,7 +235,7 @@ function initEnrollmentForm() {
       status.textContent = '';
       submitBtn.disabled = true;
       submitBtn.innerHTML = '<i data-lucide="loader" class="animate-spin"></i> Enviando...';
-      if (typeof lucide !== 'undefined') lucide.createIcons();
+      renderIcons();
 
       const formData = new FormData(form);
       const education = formData.get('education');
@@ -583,13 +584,18 @@ function initTestimonialsCarousel() {
   }, { passive: true });
 
   // Move at a constant speed and wrap between identical sets of cards.
+  // Só anima quando o carrossel está na tela e mede o layout uma vez, não a cada quadro.
   track.style.transition = 'none';
+  let start = 0;
+  let cycleWidth = 0;
+  let frame = null;
+  const measure = () => {
+    start = getCardOffset(totalOriginal);
+    cycleWidth = start - getCardOffset(totalOriginal * 2);
+  };
   const animate = (timestamp) => {
     const elapsed = previousFrame === null ? 0 : Math.min(timestamp - previousFrame, 50);
     previousFrame = timestamp;
-    const start = getCardOffset(totalOriginal);
-    const end = getCardOffset(totalOriginal * 2);
-    const cycleWidth = start - end;
 
     if (cycleWidth > 0) {
       position -= 56 * elapsed / 1000;
@@ -602,10 +608,21 @@ function initTestimonialsCarousel() {
         activeIndex = nearestIndex;
         currentIndex = nearestIndex;
         updateActiveCards(nearestIndex);
-          }
+      }
     }
-    requestAnimationFrame(animate);
+    frame = requestAnimationFrame(animate);
   };
   applyPosition(totalOriginal);
-  requestAnimationFrame(animate);
+  // As imagens carregam depois e podem mudar a largura dos cards.
+  new ResizeObserver(measure).observe(track);
+  allCards.forEach(card => card.querySelector('img')?.addEventListener('load', measure));
+  window.addEventListener('resize', measure, { passive: true });
+  new IntersectionObserver(([entry]) => {
+    cancelAnimationFrame(frame);
+    frame = null;
+    if (!entry.isIntersecting) return;
+    previousFrame = null;
+    measure();
+    frame = requestAnimationFrame(animate);
+  }, { rootMargin: '200px' }).observe(container);
 }

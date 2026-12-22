@@ -3,10 +3,14 @@
 <head>
   <script src="/attribution.js"></script>
   <!-- Google Tag Manager -->
+  <!-- O gtm.js entra depois que a página carrega (ou no primeiro toque). Eventos enviados antes ficam na fila do dataLayer. -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  new Date().getTime(),event:'gtm.js'});var done=false,ev=['pointerdown','keydown','touchstart','scroll'];
+  function load(){if(done)return;done=true;ev.forEach(function(e){w.removeEventListener(e,load)});
+  var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);}
+  ev.forEach(function(e){w.addEventListener(e,load,{passive:true})});
+  if(d.readyState==='complete')load();else w.addEventListener('load',load);setTimeout(load,3000);
   })(window,document,'script','dataLayer','GTM-MTZ9NFFN');</script>
   <!-- End Google Tag Manager -->
 
@@ -47,17 +51,15 @@
   <!-- Favicon -->
   <link rel="icon" type="image/webp" href="/favicon.webp">
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://connect.facebook.net">
+  <!-- Fontes no próprio site -->
+  <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/matricula.css">
   
-  <!-- Lucide Icons CDN -->
-  <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body class="matricula-page">
   <!-- Google Tag Manager (noscript) -->
@@ -246,7 +248,7 @@
           <!-- Mapa 1 -->
           <div class="student-map-card glassmorphism lightbox-trigger">
             <div class="student-map-image-wrapper">
-              <img src="/mapas/1.jpeg" alt="Projeto criado por aluno 1" loading="lazy">
+              <img src="/mapas/1.webp" srcset="/mapas/1-800.webp 800w, /mapas/1.webp 1600w" sizes="(max-width: 767px) 266px, 400px" alt="Projeto criado por aluno 1" loading="lazy" decoding="async">
               <div class="student-map-overlay">
                 <span class="zoom-btn"><i data-lucide="zoom-in"></i> Ampliar</span>
               </div>
@@ -256,7 +258,7 @@
           <!-- Mapa 2 -->
           <div class="student-map-card glassmorphism lightbox-trigger">
             <div class="student-map-image-wrapper">
-              <img src="/mapas/2.jpeg" alt="Projeto criado por aluno 2" loading="lazy">
+              <img src="/mapas/2.webp" srcset="/mapas/2-800.webp 800w, /mapas/2.webp 1600w" sizes="(max-width: 767px) 266px, 400px" alt="Projeto criado por aluno 2" loading="lazy" decoding="async">
               <div class="student-map-overlay">
                 <span class="zoom-btn"><i data-lucide="zoom-in"></i> Ampliar</span>
               </div>
@@ -266,7 +268,7 @@
           <!-- Mapa 3 -->
           <div class="student-map-card glassmorphism lightbox-trigger">
             <div class="student-map-image-wrapper">
-              <img src="/mapas/3.jpeg" alt="Projeto criado por aluno 3" loading="lazy">
+              <img src="/mapas/3.webp" srcset="/mapas/3-800.webp 800w, /mapas/3.webp 1600w" sizes="(max-width: 767px) 266px, 400px" alt="Projeto criado por aluno 3" loading="lazy" decoding="async">
               <div class="student-map-overlay">
                 <span class="zoom-btn"><i data-lucide="zoom-in"></i> Ampliar</span>
               </div>
@@ -284,7 +286,7 @@
       <div class="container grid-2">
         <div class="instructor-image-wrapper reveal">
           <div class="photo-glow-border">
-            <img src="/foto-henrique.jpg" alt="Henrique — Diretor Pedagógico da Ambiental Pro" class="instructor-photo">
+            <img src="/foto-henrique.webp" srcset="/foto-henrique-800.webp 800w, /foto-henrique.webp 1200w" sizes="(max-width: 767px) 266px, 480px" width="1200" height="1884" loading="lazy" decoding="async" alt="Henrique — Diretor Pedagógico da Ambiental Pro" class="instructor-photo">
             <div class="floating-accent-box">
               <span class="floating-number">80k+</span>
               <span class="floating-label">Alunos Treinados</span>
